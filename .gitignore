@@ -1,0 +1,42 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+*.key
+*.pem
+
+# PHP dependencies and tooling
+/vendor/
+/composer.lock
+.phpunit.result.cache
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+.cache/
+
+# User uploads - keep folders only
+public/uploads/*
+!public/uploads/.gitkeep
+public/uploads/prescriptions/*
+!public/uploads/prescriptions/.gitkeep
+public/admin/uploads/*
+!public/admin/uploads/.gitkeep
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database local exports
+*.sql.gz
+*.dump
+*.bak
+
+# Docker
+.docker/
